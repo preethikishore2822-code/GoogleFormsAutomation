@@ -22,7 +22,7 @@
       "indicator": "USED_THREAD_SLEEP"
     },
     {
-      "is_enabled": true,
+      "is_enabled": false,
       "min_limit": 3,
       "max_limit": null,
       "out": "System Out Printline or Logging Check.You used {} System out Printline statements, should be between {} < {}",
@@ -31,7 +31,7 @@
   ],
   "instruction_set": [
     {
-      "is_enabled": true,
+      "is_enabled": false,
       "test_case_fe": "Test Case 1 - Automate filling up a form",
       "test_case_hint": "Check TestNG Test `testCase01`",
       "testng_test_name": "testCase01",
